@@ -1,0 +1,8 @@
+{
+  "fourrooms_seed42_critical_door": "lower_vertical",
+  "fourrooms_seed2025_critical_door": "upper_vertical",
+  "fetchreach_eval_seed": 900000,
+  "fetchreach_nominal_steps": 3,
+  "fetchreach_gain_0p10_steps": 31,
+  "demo_reel": "/content/drive/MyDrive/Embodied_RL_Robustness/phase2_video_demo/phase2_case_study_demo_reel.mp4"
+}

@@ -1,0 +1,17 @@
+{
+  "step": "MVP Step 2B - Extended Dynamics Shift",
+  "environment_id": "MiniGrid-Empty-8x8-v0",
+  "train_seed": 42,
+  "eval_episodes_per_condition": 200,
+  "new_action_failure_probs": [
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8
+  ],
+  "deterministic_policy": true,
+  "corruption_mode": "random_other_action",
+  "base_eval_seed": 100000
+}

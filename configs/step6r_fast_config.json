@@ -1,0 +1,36 @@
+{
+  "step": "Step 6R Fast - FourRooms 13x13 Cached Shaping",
+  "train_seed": 42,
+  "grid_size": 13,
+  "door_shift_levels": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "eval_episodes_per_condition": 200,
+  "shaping_alpha": 0.05,
+  "initial_training_timesteps": 300000,
+  "training_chunk_timesteps": 300000,
+  "max_training_timesteps": 1500000,
+  "nominal_success_threshold": 0.9,
+  "nominal_eval_episodes": 200,
+  "n_train_envs": 4,
+  "ppo": {
+    "learning_rate": 0.00025,
+    "n_steps": 1024,
+    "batch_size": 256,
+    "n_epochs": 10,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "ent_coef": 0.01,
+    "policy_kwargs": {
+      "net_arch": [
+        128,
+        128
+      ]
+    }
+  }
+}

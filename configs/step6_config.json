@@ -1,0 +1,36 @@
+{
+  "step": "Expanded MVP Step 6 - FourRooms Structural Shift Pilot",
+  "train_seed": 42,
+  "grid_size": 19,
+  "door_shift_levels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "eval_episodes_per_condition": 200,
+  "initial_training_timesteps": 500000,
+  "training_chunk_timesteps": 500000,
+  "max_training_timesteps": 2000000,
+  "nominal_success_threshold": 0.9,
+  "nominal_eval_episodes": 200,
+  "n_train_envs": 8,
+  "ppo": {
+    "learning_rate": 0.00025,
+    "n_steps": 1024,
+    "batch_size": 256,
+    "n_epochs": 10,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "ent_coef": 0.01,
+    "policy_kwargs": {
+      "net_arch": [
+        128,
+        128
+      ]
+    }
+  }
+}

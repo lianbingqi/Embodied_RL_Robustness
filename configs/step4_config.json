@@ -1,0 +1,16 @@
+{
+  "step": "MVP Step 4 - Spatial Shift",
+  "training_grid_size": 8,
+  "test_grid_sizes": [
+    8,
+    10,
+    12,
+    14,
+    16,
+    18
+  ],
+  "train_seed": 42,
+  "eval_episodes_per_condition": 200,
+  "deterministic_policy": true,
+  "base_eval_seed": 300000
+}

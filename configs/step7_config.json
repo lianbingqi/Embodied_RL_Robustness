@@ -1,0 +1,47 @@
+{
+  "step": "Step 7 - Domain Randomization Mitigation Pilot",
+  "environment_id": "MiniGrid-Empty-8x8-v0",
+  "seed": 42,
+  "train_p_min": 0.0,
+  "train_p_max": 0.2,
+  "initial_training_timesteps": 300000,
+  "training_chunk_timesteps": 100000,
+  "max_training_timesteps": 600000,
+  "nominal_success_threshold": 0.9,
+  "nominal_eval_episodes": 200,
+  "n_train_envs": 8,
+  "dynamics_test_probs": [
+    0.0,
+    0.2,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8
+  ],
+  "observability_mask_levels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "eval_episodes_per_condition": 200,
+  "ppo": {
+    "learning_rate": 0.00025,
+    "n_steps": 1024,
+    "batch_size": 256,
+    "n_epochs": 10,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "ent_coef": 0.01,
+    "policy_kwargs": {
+      "net_arch": [
+        128,
+        128
+      ]
+    }
+  }
+}

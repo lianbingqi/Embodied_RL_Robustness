@@ -1,0 +1,17 @@
+{
+  "step": "MVP Step 2 - Dynamics Shift",
+  "environment_id": "MiniGrid-Empty-8x8-v0",
+  "train_seed": 42,
+  "eval_episodes_per_condition": 200,
+  "action_failure_probs": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.3
+  ],
+  "deterministic_policy": true,
+  "corruption_mode": "random_other_action",
+  "base_eval_seed": 20000
+}

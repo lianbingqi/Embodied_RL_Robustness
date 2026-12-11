@@ -1,0 +1,15 @@
+{
+  "step": "Step 6S - Route Diagnostic + Paired Structural Shift",
+  "grid_size": 13,
+  "train_seed": 42,
+  "shift_levels": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "eval_episodes_per_condition": 200,
+  "nominal_diagnostic_episodes": 5,
+  "base_eval_seed": 4000000
+}

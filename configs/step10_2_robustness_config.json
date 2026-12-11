@@ -1,0 +1,33 @@
+{
+  "step": "Step 10.2 - Robustness Checks",
+  "analysis_version": "v1",
+  "policy_seeds": [
+    42,
+    123,
+    2024,
+    2025,
+    2026
+  ],
+  "degraded_success_threshold": 0.8,
+  "blocked_thresholds": [
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7
+  ],
+  "revisit_thresholds": [
+    0.7,
+    0.8,
+    0.9
+  ],
+  "bootstrap_resamples": 10000,
+  "bootstrap_seed": 20261113,
+  "features": [
+    "log_length_ratio",
+    "normalized_path_efficiency",
+    "entropy_delta",
+    "revisit_delta",
+    "blocked_forward_delta"
+  ]
+}

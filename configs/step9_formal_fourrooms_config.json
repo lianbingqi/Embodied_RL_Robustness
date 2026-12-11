@@ -1,0 +1,73 @@
+{
+  "step": "Step 9 - Formal FourRooms Multi-Seed D/O/S Study",
+  "protocol_version": "v1",
+  "grid_size": 13,
+  "train_seeds": [
+    42,
+    123,
+    2024,
+    2025,
+    2026
+  ],
+  "training_timesteps": 300000,
+  "nominal_success_threshold": 1.0,
+  "n_train_envs": 4,
+  "distance_shaping_alpha": 0.05,
+  "dynamics_probs": [
+    0.0,
+    0.2,
+    0.4,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8
+  ],
+  "dynamics_eval_episodes_per_seed_condition": 200,
+  "observability_levels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "deterministic_eval_repeats": 1,
+  "structural_pair_displacements": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "failure_thresholds": [
+    0.8,
+    0.5,
+    0.2
+  ],
+  "bootstrap_resamples": 5000,
+  "bootstrap_seed": 20261112,
+  "ppo": {
+    "learning_rate": 0.00025,
+    "n_steps": 1024,
+    "batch_size": 256,
+    "n_epochs": 10,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "ent_coef": 0.01,
+    "policy_kwargs": {
+      "net_arch": [
+        128,
+        128
+      ]
+    }
+  },
+  "force_retrain": false,
+  "run_structural": true,
+  "run_dynamics": true,
+  "run_observability": true
+}

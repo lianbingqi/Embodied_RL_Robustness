@@ -1,0 +1,14 @@
+{
+  "step": "Step 10.1 - Mechanism Refinement",
+  "analysis_version": "v1",
+  "policy_seeds": [
+    42,
+    123,
+    2024,
+    2025,
+    2026
+  ],
+  "degraded_success_threshold": 0.8,
+  "blocked_trapping_threshold": 0.5,
+  "looping_revisit_threshold": 0.8
+}

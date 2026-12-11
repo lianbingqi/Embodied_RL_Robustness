@@ -1,0 +1,36 @@
+{
+  "step": "Step 9B - Evaluation-Only Refinement",
+  "protocol_version": "v1.1",
+  "grid_size": 13,
+  "train_seeds": [
+    42,
+    123,
+    2024,
+    2025,
+    2026
+  ],
+  "new_dynamics_probs": [
+    0.05,
+    0.1,
+    0.15,
+    0.25,
+    0.3,
+    0.35
+  ],
+  "new_dynamics_episodes_per_seed_condition": 100,
+  "top_up_dynamics_probs": [],
+  "top_up_target_episodes": 200,
+  "door_names": [
+    "upper_vertical",
+    "lower_vertical",
+    "left_horizontal",
+    "right_horizontal"
+  ],
+  "failure_thresholds": [
+    0.8,
+    0.5,
+    0.2
+  ],
+  "bootstrap_resamples": 5000,
+  "bootstrap_seed": 20261113
+}

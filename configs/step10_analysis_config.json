@@ -1,0 +1,30 @@
+{
+  "step": "Step 10 - Failure Geometry and Behavioral Signatures",
+  "analysis_version": "v1",
+  "policy_seeds": [
+    42,
+    123,
+    2024,
+    2025,
+    2026
+  ],
+  "boundary_thresholds": [
+    0.8,
+    0.5,
+    0.2
+  ],
+  "primary_warning_thresholds": [
+    0.8,
+    0.5
+  ],
+  "degraded_success_threshold": 0.8,
+  "permutation_tests": 500,
+  "permutation_seed": 20261113,
+  "signature_features": [
+    "log_length_ratio",
+    "normalized_path_efficiency",
+    "entropy_delta",
+    "revisit_delta",
+    "blocked_forward_delta"
+  ]
+}

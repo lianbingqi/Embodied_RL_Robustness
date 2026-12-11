@@ -1,0 +1,16 @@
+{
+  "step": "MVP Step 3 - Observability Shift",
+  "environment_id": "MiniGrid-Empty-8x8-v0",
+  "train_seed": 42,
+  "eval_episodes_per_condition": 200,
+  "mask_levels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "deterministic_policy": true,
+  "base_eval_seed": 200000
+}

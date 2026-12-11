@@ -1,0 +1,30 @@
+{
+  "step": "Step 11A-v2E - FetchReach Severity Extension",
+  "environment": "FetchReach-v4",
+  "seeds": [
+    42,
+    123,
+    2024,
+    2025,
+    2026
+  ],
+  "max_episode_steps": 50,
+  "goal_threshold_m": 0.05,
+  "actuation_extension_sigmas": [
+    0.75,
+    1.0,
+    1.5,
+    2.0,
+    3.0
+  ],
+  "sensor_extension_sigmas_m": [
+    0.125,
+    0.15,
+    0.2,
+    0.3,
+    0.4,
+    0.5
+  ],
+  "retraining": false,
+  "uses_same_fixed_eval_seeds": true
+}

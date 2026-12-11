@@ -1,0 +1,3 @@
+policy_seed,cumulative_training_steps,stage_increment_steps,stage_training_seconds,stage_training_minutes,nominal_qc_success_rate,nominal_qc_mean_steps,nominal_qc_mean_final_distance_m,nominal_qc_mean_path_efficiency,qc_pass,checkpoint
+42,20000,20000,271.8394703865051,4.530657839775086,1.0,2.966666666666667,0.038061632221481796,0.804915695649566,True,/content/drive/MyDrive/Embodied_RL_Robustness_Step11_Reach/models/seed_42/sac_her_fetchreach_seed42_step20000.zip
+123,20000,20000,267.9423129558563,4.465705215930939,1.0,3.1333333333333333,0.04142175936990344,0.823711345916707,True,/content/drive/MyDrive/Embodied_RL_Robustness_Step11_Reach/models/seed_123/sac_her_fetchreach_seed123_step20000.zip

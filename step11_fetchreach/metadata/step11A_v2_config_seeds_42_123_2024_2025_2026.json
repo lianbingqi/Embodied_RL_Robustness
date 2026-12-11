@@ -1,0 +1,64 @@
+{
+  "step": "Step 11A-v2 - FetchReach Physics Worker",
+  "environment": "FetchReach-v4",
+  "seeds_to_run": [
+    42,
+    123,
+    2024,
+    2025,
+    2026
+  ],
+  "max_episode_steps": 50,
+  "goal_threshold_m": 0.05,
+  "minimum_initial_goal_distance_m": 0.075,
+  "training_stages_cumulative": [
+    20000,
+    50000,
+    100000
+  ],
+  "nominal_qc_threshold": 0.9,
+  "n_qc_episodes": 30,
+  "sac_her": {
+    "learning_rate": 0.001,
+    "buffer_size": 1000000,
+    "learning_starts": 1000,
+    "batch_size": 256,
+    "gamma": 0.95,
+    "tau": 0.005,
+    "train_freq": 1,
+    "gradient_steps": 1,
+    "ent_coef": "auto",
+    "policy_net_arch": [
+      64,
+      64
+    ],
+    "n_critics": 1,
+    "her_n_sampled_goal": 4,
+    "her_goal_selection_strategy": "future"
+  },
+  "n_eval_episodes": 50,
+  "actuation_noise_sigmas": [
+    0.0,
+    0.025,
+    0.05,
+    0.075,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.4,
+    0.5
+  ],
+  "sensor_noise_sigmas_m": [
+    0.0,
+    0.001,
+    0.0025,
+    0.005,
+    0.01,
+    0.02,
+    0.03,
+    0.05,
+    0.075,
+    0.1
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "step": "Step 12 - FetchReach Multiplicative Actuator-Gain Control",
+  "environment": "FetchReach-v4",
+  "policy_seeds": [
+    42,
+    123,
+    2024,
+    2025,
+    2026
+  ],
+  "max_episode_steps": 50,
+  "goal_threshold_m": 0.05,
+  "actuator_gains": [
+    1.0,
+    0.8,
+    0.6,
+    0.4,
+    0.3,
+    0.2,
+    0.1,
+    0.05
+  ],
+  "n_eval_episodes_per_gain": 50,
+  "retraining": false,
+  "uses_same_fixed_eval_seeds_as_step11": true,
+  "perturbation_definition": "Executed xyz action equals gain times requested xyz action. The gripper-control channel is unchanged."
+}

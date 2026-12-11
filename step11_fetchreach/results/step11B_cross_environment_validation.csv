@@ -1,0 +1,9 @@
+environment,shift_family,threshold_tau,success_boundary_status,success_boundaries_reached,n_policies,mean_success_boundary_intensity,mean_efficiency_boundary_intensity,warning_margin_value,warning_margin_interpretation
+MiniGrid/FourRooms,Dynamics,0.8,observed,5,5,0.7125,0.125,0.5875,observed mean
+MiniGrid/FourRooms,Dynamics,0.5,observed,5,5,0.8125,0.2625,0.55,observed mean
+MiniGrid/FourRooms,Observability,0.8,observed,5,5,0.3999999999999999,0.3428571428571428,0.0571428571428571,observed mean
+MiniGrid/FourRooms,Observability,0.5,observed,5,5,0.3999999999999999,0.3999999999999999,0.0,observed mean
+FetchReach / MuJoCo,Actuation,0.5,partly or fully right-censored,0,5,,0.5,0.5,minimum policy-level lower bound
+FetchReach / MuJoCo,Actuation,0.8,partly or fully right-censored,2,5,1.0,0.25,0.75,minimum policy-level lower bound
+FetchReach / MuJoCo,Sensor,0.5,observed,5,5,1.0,0.21000000000000002,0.79,observed mean
+FetchReach / MuJoCo,Sensor,0.8,observed,5,5,0.6000000000000001,0.1,0.5,observed mean

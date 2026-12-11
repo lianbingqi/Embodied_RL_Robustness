@@ -1,0 +1,5 @@
+shift_family,threshold_tau,success_boundary_status,mean_efficiency_boundary_intensity,warning_margin
+actuation,0.8,right-censored for 3/5 policies,0.25,>= 0.750
+actuation,0.5,right-censored for 5/5 policies,0.5,>= 0.500
+sensor,0.8,observed for all policies,0.1,0.500
+sensor,0.5,observed for all policies,0.21000000000000002,0.790

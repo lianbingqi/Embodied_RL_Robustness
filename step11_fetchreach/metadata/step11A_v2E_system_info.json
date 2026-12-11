@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-11-16T00:43:55.078603",
+  "python": "3.13.16",
+  "torch": "2.14.1+cu130",
+  "cuda_available": true,
+  "cuda_device": "NVIDIA A100-SXM4-80GB",
+  "gymnasium": "1.4.0",
+  "gymnasium_robotics": "1.4.2",
+  "stable_baselines3": "2.9.2",
+  "mujoco": "3.3.0"
+}

@@ -1,0 +1,18 @@
+{
+  "step": "Step 12 - Multiplicative Actuator-Gain Control",
+  "n_policy_seeds": 5,
+  "tau_0.8": {
+    "efficiency_boundaries_reached": 0,
+    "success_boundaries_reached": 5,
+    "mean_warning_margin_if_uncensored": null,
+    "minimum_warning_margin_lower_bound": NaN
+  },
+  "tau_0.5": {
+    "efficiency_boundaries_reached": 0,
+    "success_boundaries_reached": 5,
+    "mean_warning_margin_if_uncensored": null,
+    "minimum_warning_margin_lower_bound": NaN
+  },
+  "max_observed_action_saturation": 0.015999999999999997,
+  "interpretation_guardrail": "This is a control for the additive-noise actuation result. It tests whether behavioral degradation precedes task-success collapse under deterministic actuator weakening without relying on additive execution-noise clipping."
+}

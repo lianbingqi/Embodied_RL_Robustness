@@ -1,0 +1,11 @@
+policy_seed,threshold_tau,efficiency_boundary_reached,efficiency_boundary_severity,efficiency_boundary_gain,success_boundary_reached,success_boundary_severity,success_boundary_gain,warning_margin,warning_margin_lower_bound,right_censored
+42,0.8,False,,,True,0.95,0.05,,,True
+42,0.5,False,,,True,0.95,0.05,,,True
+123,0.8,False,,,True,0.95,0.05,,,True
+123,0.5,False,,,True,0.95,0.05,,,True
+2024,0.8,False,,,True,0.95,0.05,,,True
+2024,0.5,False,,,True,0.95,0.05,,,True
+2025,0.8,False,,,True,0.95,0.05,,,True
+2025,0.5,False,,,True,0.95,0.05,,,True
+2026,0.8,False,,,True,0.95,0.05,,,True
+2026,0.5,False,,,True,0.95,0.05,,,True

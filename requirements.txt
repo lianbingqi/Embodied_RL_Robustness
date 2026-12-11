@@ -1,0 +1,17 @@
+# Reference stack from saved 2026 execution metadata; not a tested cross-platform lockfile.
+# Google Colab notebooks also contain their own installation cells.
+gymnasium==1.4.0
+minigrid==3.2.0
+stable-baselines3==2.9.2
+gymnasium-robotics==1.4.2
+mujoco==3.3.0
+numpy>=1.26
+pandas>=2.2
+matplotlib>=3.8
+scipy
+scikit-learn>=1.5
+imageio
+imageio-ffmpeg
+pillow
+# torch was installed in the original Colab environment: 2.14.1+cu130.
+# Install a Torch build compatible with your own environment / CUDA runtime.

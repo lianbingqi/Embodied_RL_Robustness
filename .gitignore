@@ -1,0 +1,15 @@
+# Local execution artifacts; do NOT ignore model checkpoint .zip files.
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+# Historical handoff archives are in the complete Google Drive package.
+handoff/
+**/handoff/
+# Keep .zip model checkpoints under models/ tracked.

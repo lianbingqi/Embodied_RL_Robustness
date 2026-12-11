@@ -1,0 +1,2 @@
+environment,train_seed,training_timesteps,training_seconds,eval_episodes,success_rate,mean_return,std_return,mean_episode_length,std_episode_length,success_threshold,passed_step1
+MiniGrid-Empty-8x8-v0,42,200000,147.5568070411682,200,1.0,0.9613281249999998,3.4503280056673915e-15,11.0,0.0,0.9,True

@@ -1,0 +1,6 @@
+seed,1,2,3,4,5,6,7
+42,,,,blocked-action trapping,blocked-action trapping,blocked-action trapping,looping / revisit-heavy
+123,looping / revisit-heavy,,,blocked-action trapping,blocked-action trapping,blocked-action trapping,looping / revisit-heavy
+2024,,,,blocked-action trapping,blocked-action trapping,blocked-action trapping,looping / revisit-heavy
+2025,looping / revisit-heavy,looping / revisit-heavy,looping / revisit-heavy,looping / revisit-heavy,looping / revisit-heavy,looping / revisit-heavy,looping / revisit-heavy
+2026,looping / revisit-heavy,looping / revisit-heavy,looping / revisit-heavy,looping / revisit-heavy,looping / revisit-heavy,looping / revisit-heavy,looping / revisit-heavy

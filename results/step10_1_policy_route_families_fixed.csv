@@ -1,0 +1,6 @@
+seed,room_sequence,route_tokens,route_family
+42,UL -> DOOR/WALL -> LL -> DOOR/WALL -> LR,UL|DOOR/WALL|LL|DOOR/WALL|LR,lower route: UL -> LL -> LR
+123,UL -> DOOR/WALL -> LL -> DOOR/WALL -> LR,UL|DOOR/WALL|LL|DOOR/WALL|LR,lower route: UL -> LL -> LR
+2024,UL -> DOOR/WALL -> LL -> DOOR/WALL -> LR,UL|DOOR/WALL|LL|DOOR/WALL|LR,lower route: UL -> LL -> LR
+2025,UL -> DOOR/WALL -> UR -> DOOR/WALL -> LR,UL|DOOR/WALL|UR|DOOR/WALL|LR,upper route: UL -> UR -> LR
+2026,UL -> DOOR/WALL -> UR -> DOOR/WALL -> LR,UL|DOOR/WALL|UR|DOOR/WALL|LR,upper route: UL -> UR -> LR

@@ -1,0 +1,38 @@
+{
+  "finding_1_warning_geometry": {
+    "statement": "Dynamics exhibits a wide behavioral-warning region: path efficiency crosses degradation thresholds substantially before task success, unlike the tighter coupling observed in the other shift families.",
+    "tau_0_8_mean_warning_margin": 0.5875,
+    "tau_0_5_mean_warning_margin": 0.55
+  },
+  "finding_2_hidden_structural_dependency": {
+    "statement": "Policies with identical nominal success and identical topology-averaged structural robustness can rely on different doorway pairs and route families.",
+    "max_observed_vs_combinatorial_absolute_error": 5.551115123125783e-17,
+    "route_families": [
+      {
+        "seed": 42,
+        "route_family": "lower route: UL -> LL -> LR"
+      },
+      {
+        "seed": 123,
+        "route_family": "lower route: UL -> LL -> LR"
+      },
+      {
+        "seed": 2024,
+        "route_family": "lower route: UL -> LL -> LR"
+      },
+      {
+        "seed": 2025,
+        "route_family": "upper route: UL -> UR -> LR"
+      },
+      {
+        "seed": 2026,
+        "route_family": "upper route: UL -> UR -> LR"
+      }
+    ]
+  },
+  "finding_3_source_mechanism_non_identity": {
+    "statement": "Behavioral signatures are informative but not one-to-one with perturbation source: blocked Observability failures systematically overlap with Structural trapping, while looping Observability failures remain behaviorally distinct.",
+    "blocked_observability_structural_confusion_rate": 1.0,
+    "looping_observability_structural_confusion_rate": 0.0
+  }
+}

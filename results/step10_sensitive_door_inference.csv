@@ -1,0 +1,6 @@
+seed,route_family,n_sensitive_doors,sensitive_doors,non_sensitive_doors
+42,lower route: UL -> LL -> LR,2,lower_vertical|left_horizontal,upper_vertical|right_horizontal
+123,lower route: UL -> LL -> LR,2,lower_vertical|left_horizontal,upper_vertical|right_horizontal
+2024,lower route: UL -> LL -> LR,2,lower_vertical|left_horizontal,upper_vertical|right_horizontal
+2025,other / ambiguous,2,upper_vertical|right_horizontal,lower_vertical|left_horizontal
+2026,other / ambiguous,2,upper_vertical|right_horizontal,lower_vertical|left_horizontal

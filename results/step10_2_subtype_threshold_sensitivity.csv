@@ -1,0 +1,31 @@
+blocked_threshold,revisit_threshold,failure_subtype,n_samples,fraction_of_degraded_observability,classifier_correct_rate,predicted_structural_rate
+0.3,0.7,blocked-action trapping,9,0.3333333333333333,0.0,1.0
+0.3,0.7,looping / revisit-heavy,18,0.6666666666666666,1.0,0.0
+0.3,0.8,blocked-action trapping,9,0.3333333333333333,0.0,1.0
+0.3,0.8,looping / revisit-heavy,18,0.6666666666666666,1.0,0.0
+0.3,0.9,blocked-action trapping,9,0.3333333333333333,0.0,1.0
+0.3,0.9,looping / revisit-heavy,18,0.6666666666666666,1.0,0.0
+0.4,0.7,blocked-action trapping,9,0.3333333333333333,0.0,1.0
+0.4,0.7,looping / revisit-heavy,18,0.6666666666666666,1.0,0.0
+0.4,0.8,blocked-action trapping,9,0.3333333333333333,0.0,1.0
+0.4,0.8,looping / revisit-heavy,18,0.6666666666666666,1.0,0.0
+0.4,0.9,blocked-action trapping,9,0.3333333333333333,0.0,1.0
+0.4,0.9,looping / revisit-heavy,18,0.6666666666666666,1.0,0.0
+0.5,0.7,blocked-action trapping,9,0.3333333333333333,0.0,1.0
+0.5,0.7,looping / revisit-heavy,18,0.6666666666666666,1.0,0.0
+0.5,0.8,blocked-action trapping,9,0.3333333333333333,0.0,1.0
+0.5,0.8,looping / revisit-heavy,18,0.6666666666666666,1.0,0.0
+0.5,0.9,blocked-action trapping,9,0.3333333333333333,0.0,1.0
+0.5,0.9,looping / revisit-heavy,18,0.6666666666666666,1.0,0.0
+0.6,0.7,blocked-action trapping,9,0.3333333333333333,0.0,1.0
+0.6,0.7,looping / revisit-heavy,18,0.6666666666666666,1.0,0.0
+0.6,0.8,blocked-action trapping,9,0.3333333333333333,0.0,1.0
+0.6,0.8,looping / revisit-heavy,18,0.6666666666666666,1.0,0.0
+0.6,0.9,blocked-action trapping,9,0.3333333333333333,0.0,1.0
+0.6,0.9,looping / revisit-heavy,18,0.6666666666666666,1.0,0.0
+0.7,0.7,blocked-action trapping,9,0.3333333333333333,0.0,1.0
+0.7,0.7,looping / revisit-heavy,18,0.6666666666666666,1.0,0.0
+0.7,0.8,blocked-action trapping,9,0.3333333333333333,0.0,1.0
+0.7,0.8,looping / revisit-heavy,18,0.6666666666666666,1.0,0.0
+0.7,0.9,blocked-action trapping,9,0.3333333333333333,0.0,1.0
+0.7,0.9,looping / revisit-heavy,18,0.6666666666666666,1.0,0.0

@@ -1,0 +1,4 @@
+finding,evidence
+Dynamics warning geometry,mean W_0.8=0.5875; mean W_0.5=0.5500
+Hidden structural dependencies,max observed-vs-combinatorial error=5.551e-17; two distinct route families across five nominally successful policies
+Source-mechanism non-identity,Observability blocked-trapping samples predicted as Structural at 1.000; errors are concentrated by mechanism rather than random

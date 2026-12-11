@@ -1,0 +1,3 @@
+failure_subtype,n_samples,n_correct,n_pred_structural,accuracy,structural_confusion_rate
+blocked-action trapping,9,0,9,0.0,1.0
+looping / revisit-heavy,18,18,0,1.0,0.0

@@ -1,0 +1,16 @@
+group_a,group_b,feature,mean_difference_a_minus_b,ci_low,ci_high,ci_excludes_zero,n_a,n_b
+Structural trapping,Observability blocked,log_length_ratio,-0.017023845767518253,-0.022698461023357375,-0.012058557418657578,True,60,9
+Structural trapping,Observability blocked,normalized_path_efficiency,0.00029585798816563966,0.00020956607495066504,0.0003821499013806212,True,60,9
+Structural trapping,Observability blocked,entropy_delta,0.005212766162974725,-0.21505792654784975,0.19883543654751998,False,60,9
+Structural trapping,Observability blocked,revisit_delta,-0.011830031729697321,-0.016278804169167976,-0.007442717712889036,True,60,9
+Structural trapping,Observability blocked,blocked_forward_delta,0.002218934911242587,0.0012697238658776477,0.003143491124260267,True,60,9
+Observability blocked,Observability looping,log_length_ratio,0.03310192232572984,0.02364423023266493,0.04019519139552852,True,9,18
+Observability blocked,Observability looping,normalized_path_efficiency,-0.0005752794214331884,-0.0006985535831688754,-0.0004109138724522794,True,9,18
+Observability blocked,Observability looping,entropy_delta,0.018958779447430324,-0.18740454814871566,0.24701871745507345,False,9,18
+Observability blocked,Observability looping,revisit_delta,0.021893372018790158,0.015280040781713078,0.02789092797453996,True,9,18
+Observability blocked,Observability looping,blocked_forward_delta,0.9911242603550297,0.9911242603550297,0.9911242603550297,True,9,18
+Dynamics degraded,Structural trapping,log_length_ratio,-0.23614228302160312,-0.28943048031254437,-0.18840744371680254,True,28,60
+Dynamics degraded,Structural trapping,normalized_path_efficiency,0.01136185635612377,0.008527595178494976,0.014627848076132868,True,28,60
+Dynamics degraded,Structural trapping,entropy_delta,-0.026551031759906307,-0.10673644346809369,0.049842177133159145,False,28,60
+Dynamics degraded,Structural trapping,revisit_delta,-0.05728069154794457,-0.06753750450554061,-0.04761202895595068,True,28,60
+Dynamics degraded,Structural trapping,blocked_forward_delta,-0.8772348594166788,-0.8912449236267855,-0.8624893627591745,True,28,60

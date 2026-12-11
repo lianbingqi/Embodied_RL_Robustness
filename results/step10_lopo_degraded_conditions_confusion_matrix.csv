@@ -1,0 +1,4 @@
+,pred_dynamics,pred_observability,pred_structural
+true_dynamics,27,1,0
+true_observability,0,18,9
+true_structural,0,0,60

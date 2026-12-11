@@ -1,0 +1,8 @@
+check,result
+Blocked subtype count stability,9 to 9
+Blocked -> Structural confusion stability,1.000 to 1.000
+Looping subtype count stability,18 to 18
+Looping correct-classification stability,1.000 to 1.000
+Full-feature LOPO balanced accuracy,0.849
+Largest leave-one-feature-out accuracy drop,blocked_forward_delta: -0.250
+Best single feature,revisit_delta: 0.669

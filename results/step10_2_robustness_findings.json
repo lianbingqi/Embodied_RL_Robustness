@@ -1,0 +1,26 @@
+{
+  "subtype_threshold_stability": {
+    "blocked_count_constant_across_grid": true,
+    "blocked_structural_confusion_rate_constant_across_grid": true,
+    "looping_count_constant_across_grid": true,
+    "looping_correct_classification_constant_across_grid": true,
+    "summary": {
+      "blocked_count_min": 9.0,
+      "blocked_count_max": 9.0,
+      "blocked_structural_confusion_rate_min": 1.0,
+      "blocked_structural_confusion_rate_max": 1.0,
+      "looping_count_min": 18.0,
+      "looping_count_max": 18.0,
+      "looping_correct_rate_min": 1.0,
+      "looping_correct_rate_max": 1.0
+    }
+  },
+  "feature_ablation": {
+    "full_feature_balanced_accuracy": 0.8488888888888889,
+    "largest_accuracy_drop_when_removed": "blocked_forward_delta",
+    "largest_accuracy_drop": -0.24984126984126998,
+    "best_single_feature": "revisit_delta",
+    "best_single_feature_balanced_accuracy": 0.6688888888888889
+  },
+  "interpretation_guardrail": "Subtype labels are operational behavioral categories. Robustness across thresholds supports stability of the observed split, but does not establish a unique causal taxonomy."
+}

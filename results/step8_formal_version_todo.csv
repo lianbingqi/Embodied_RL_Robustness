@@ -1,0 +1,7 @@
+priority,task,reason,planned_fix
+1,FourRooms structural-shift resolution,Current paired structural perturbation jumps from full success to complete failure between adjacent tested levels.,Introduce finer structural perturbation levels / staged chokepoint changes.
+2,FourRooms multi-seed replication,Structural confident-trapping result is currently a single-seed pilot.,Replicate structural failure boundaries and behavioral signatures across at least five training seeds.
+3,Cross-environment replication of dynamics and observability,Current replicated dynamics/observability results are centered on Empty-8x8.,Test whether the same qualitative signatures persist in structured navigation tasks.
+4,Additional policy classes,Current MVP uses PPO only.,Add DQN and/or RecurrentPPO to test algorithm dependence.
+5,External benchmark validation,MiniGrid is a controlled diagnostic laboratory rather than a realistic robotics benchmark.,Validate the central failure-geometry findings on a continuous-control robustness benchmark such as Robust-Gymnasium.
+6,Formal statistical modeling,MVP primarily uses descriptive curves and seed-level summaries.,"Use hierarchical / mixed-effects analysis, breakpoint models, bootstrap uncertainty, and boundary-distribution comparisons."

@@ -1,0 +1,2 @@
+train_seed,new_timesteps_this_run,success_rate,mean_return,mean_episode_length,passed
+42,300000,1.0,0.9833579881656805,25.0,True

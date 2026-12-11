@@ -1,0 +1,5 @@
+environment,shift_family,n_training_seeds,nominal_success,minimum_success,max_mean_episode_length,max_mean_entropy,max_mean_revisit_rate
+Empty-8x8,dynamics,5,1.0,0.3889999999999999,212.593,0.1378419447355709,0.9118662734171789
+Empty-8x8,observability,5,1.0,0.0,256.0,0.547362387762405,0.96796875
+Empty-8x8,spatial,5,1.0,1.0,31.0,0.0125574582912535,0.0909090909090909
+FourRooms-13x13,structural,1,1.0,0.0,1352.0,0.0565424342546612,0.9955621301775148

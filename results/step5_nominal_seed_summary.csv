@@ -1,0 +1,6 @@
+seed,success_rate,mean_return,mean_episode_length,passed
+42,1.0,0.961328125,11.0,True
+123,1.0,0.961328125,11.0,True
+2024,1.0,0.961328125,11.0,True
+2025,1.0,0.961328125,11.0,True
+2026,1.0,0.961328125,11.0,True

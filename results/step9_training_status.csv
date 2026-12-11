@@ -1,0 +1,6 @@
+seed,model_path,num_timesteps,training_seconds_this_run,steps_per_second_this_run,nominal_success,nominal_episode_length,nominal_path_efficiency
+42,/content/drive/MyDrive/Embodied_RL_Robustness/models/ppo_fourrooms13_formal_seed42.zip,303104,0.0,,1,23,1.0
+123,/content/drive/MyDrive/Embodied_RL_Robustness/models/ppo_fourrooms13_formal_seed123.zip,303104,0.0,,1,23,1.0
+2024,/content/drive/MyDrive/Embodied_RL_Robustness/models/ppo_fourrooms13_formal_seed2024.zip,303104,0.0,,1,23,1.0
+2025,/content/drive/MyDrive/Embodied_RL_Robustness/models/ppo_fourrooms13_formal_seed2025.zip,303104,0.0,,1,24,0.9583333333333334
+2026,/content/drive/MyDrive/Embodied_RL_Robustness/models/ppo_fourrooms13_formal_seed2026.zip,303104,0.0,,1,24,0.9583333333333334

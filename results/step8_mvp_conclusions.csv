@@ -1,0 +1,6 @@
+id,claim,evidence
+C1,Different distribution-shift families produce qualitatively different failure geometries.,"Dynamics degrades gradually, observability produces policy-specific cliffs, spatial scale remains invariant, and structural shift causes abrupt local trapping."
+C2,Binary task success can substantially underestimate early robustness degradation.,"Under dynamics shift, episode length rises several-fold while success remains near 100%."
+C3,Failure signatures are mechanism-specific rather than interchangeable.,"Observability failure is associated with high entropy and looping, while structural failure shows near-total blocked actions and confident local trapping."
+C4,Failure boundaries can vary across independently trained policies.,The observability cliff occurs at different mask levels across the five PPO training seeds.
+C5,Mitigation effectiveness is shift-specific.,"Dynamics-focused domain randomization improves the dynamics transition region and shifts the 80% boundary outward, but does not improve observability failure."

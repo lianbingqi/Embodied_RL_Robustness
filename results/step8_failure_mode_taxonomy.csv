@@ -1,0 +1,5 @@
+shift_family,environment,failure_geometry,early_signature,terminal_signature,entropy_pattern,key_interpretation
+Dynamics,Empty-8x8,Graceful / recovery-heavy degradation,Episode length rises strongly before success falls,Progressive success collapse at high corruption,Gradual increase,Binary success is a lagging robustness indicator
+Observability,Empty-8x8,Policy-specific plateau-to-cliff,Little behavioral change before threshold,Timeout and heavy looping after perceptual threshold,Sharp increase around failure,Abrupt failure threshold varies across training seeds
+Spatial scale,Empty-8x8,Robust invariance,No path-efficiency degradation,No observed collapse in tested range,Nearly unchanged,Not all distribution shifts induce degradation
+Structural,FourRooms-13x13,Abrupt structural cliff,Immediate route invalidation,Confident local trapping with blocked actions,Does not rise; can decrease,Structural failure can occur with high confidence

@@ -1,0 +1,17 @@
+topology_id,severity_k,severity_normalized,moved_doors,upper_vertical_moved,lower_vertical_moved,left_horizontal_moved,right_horizontal_moved,upper_vertical_x,lower_vertical_x,left_horizontal_x,right_horizontal_x,upper_vertical_y,lower_vertical_y,left_horizontal_y,right_horizontal_y
+0000,0,0.0,none,0,0,0,0,6,6,2,10,2,10,6,6
+0001,1,0.25,right_horizontal,0,0,0,1,6,6,2,9,2,10,6,6
+0010,1,0.25,left_horizontal,0,0,1,0,6,6,3,10,2,10,6,6
+0100,1,0.25,lower_vertical,0,1,0,0,6,6,2,10,2,9,6,6
+1000,1,0.25,upper_vertical,1,0,0,0,6,6,2,10,3,10,6,6
+0011,2,0.5,left_horizontal|right_horizontal,0,0,1,1,6,6,3,9,2,10,6,6
+0101,2,0.5,lower_vertical|right_horizontal,0,1,0,1,6,6,2,9,2,9,6,6
+0110,2,0.5,lower_vertical|left_horizontal,0,1,1,0,6,6,3,10,2,9,6,6
+1001,2,0.5,upper_vertical|right_horizontal,1,0,0,1,6,6,2,9,3,10,6,6
+1010,2,0.5,upper_vertical|left_horizontal,1,0,1,0,6,6,3,10,3,10,6,6
+1100,2,0.5,upper_vertical|lower_vertical,1,1,0,0,6,6,2,10,3,9,6,6
+0111,3,0.75,lower_vertical|left_horizontal|right_horizontal,0,1,1,1,6,6,3,9,2,9,6,6
+1011,3,0.75,upper_vertical|left_horizontal|right_horizontal,1,0,1,1,6,6,3,9,3,10,6,6
+1101,3,0.75,upper_vertical|lower_vertical|right_horizontal,1,1,0,1,6,6,2,9,3,9,6,6
+1110,3,0.75,upper_vertical|lower_vertical|left_horizontal,1,1,1,0,6,6,3,10,3,9,6,6
+1111,4,1.0,upper_vertical|lower_vertical|left_horizontal|right_horizontal,1,1,1,1,6,6,3,9,3,9,6,6

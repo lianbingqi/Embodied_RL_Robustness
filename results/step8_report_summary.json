@@ -1,0 +1,18 @@
+{
+  "working_title": "Beyond Average Robustness: Mapping Failure Boundaries and Behavioral Signatures of Embodied Policies under Structured Distribution Shift",
+  "mvp_scope": [
+    "PPO on MiniGrid Empty-8x8 with five training seeds",
+    "Dynamics, observability, and spatial scale-control shifts",
+    "FourRooms-13x13 structural-shift pilot",
+    "Dynamics-focused domain-randomization mitigation pilot"
+  ],
+  "main_findings": [
+    "Different distribution-shift families produce qualitatively different failure geometries.",
+    "Binary task success can substantially underestimate early robustness degradation.",
+    "Failure signatures are mechanism-specific rather than interchangeable.",
+    "Failure boundaries can vary across independently trained policies.",
+    "Mitigation effectiveness is shift-specific."
+  ],
+  "mvp_status": "Experimental MVP complete; ready for report drafting.",
+  "recommended_next_action": "Draft MVP report and email summary for Dr. Jerry Wu before expanding the formal experiment suite."
+}

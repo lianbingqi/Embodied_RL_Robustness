@@ -1,0 +1,13 @@
+policy,shift_type,threshold_tau,first_tested_shift_below_tau
+baseline,dynamics,0.8,0.7
+baseline,dynamics,0.5,0.8
+baseline,dynamics,0.2,
+domain_randomized,dynamics,0.8,0.8
+domain_randomized,dynamics,0.5,0.8
+domain_randomized,dynamics,0.2,
+baseline,observability,0.8,3.0
+baseline,observability,0.5,3.0
+baseline,observability,0.2,3.0
+domain_randomized,observability,0.8,3.0
+domain_randomized,observability,0.5,3.0
+domain_randomized,observability,0.2,3.0

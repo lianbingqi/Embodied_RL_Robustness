@@ -1,0 +1,6 @@
+seed,status,training_seconds,model_path
+42,reused,,/content/drive/MyDrive/Embodied_RL_Robustness/models/ppo_empty8x8_seed42.zip
+123,trained,138.95327043533325,/content/drive/MyDrive/Embodied_RL_Robustness/models/ppo_empty8x8_seed123.zip
+2024,trained,138.26532435417175,/content/drive/MyDrive/Embodied_RL_Robustness/models/ppo_empty8x8_seed2024.zip
+2025,trained,134.9802188873291,/content/drive/MyDrive/Embodied_RL_Robustness/models/ppo_empty8x8_seed2025.zip
+2026,trained,139.3757622241974,/content/drive/MyDrive/Embodied_RL_Robustness/models/ppo_empty8x8_seed2026.zip

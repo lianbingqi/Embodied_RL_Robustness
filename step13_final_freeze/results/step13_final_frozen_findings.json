@@ -1,0 +1,15 @@
+{
+  "controlled_study": {
+    "warning_geometry": "FourRooms dynamics shows a broad behavior-before-success warning region, while observability and structural shifts are more tightly coupled.",
+    "structural_dependency": "Policies with the same nominal performance and aggregate structural robustness can rely on different route-critical doorway pairs.",
+    "source_mechanism_nonidentity": "The same observability shift produces blocked-trapping or looping patterns across policies, while blocked observability failures overlap behaviorally with structural trapping."
+  },
+  "physics_validation": {
+    "warning_replication": "FetchReach reproduces substantial behavioral degradation before task-success collapse under physics-based continuous control.",
+    "metric_sensitivity": "Path and temporal efficiency do not respond identically across deployment shifts.",
+    "actuator_control": "Deterministic actuator weakening reproduces strong temporal slowdown without additive execution-noise clipping, while geometric path efficiency improves."
+  },
+  "cross_environment_guardrail": "Do not compare normalized warning-margin magnitudes numerically across MiniGrid and FetchReach because their severity scales have different physical meanings and tested ranges.",
+  "experiment_status": "FROZEN_AFTER_STEP13",
+  "recommended_next_stage": "MANUSCRIPT_WRITING"
+}

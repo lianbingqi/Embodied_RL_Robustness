@@ -1,0 +1,22 @@
+{
+  "created": "2026-11-16T23:53:50.691296",
+  "policy_seeds": [
+    42,
+    123,
+    2024,
+    2025,
+    2026
+  ],
+  "threshold_sensitivity_values": [
+    0.7,
+    0.8,
+    0.9
+  ],
+  "bootstrap_resamples": 10000,
+  "bootstrap_unit": "independently trained policy seed",
+  "boundary_definition": "persistent threshold crossing",
+  "right_censoring_preserved": true,
+  "main_project_root": "/content/drive/MyDrive/Embodied_RL_Robustness",
+  "final_freeze_root": "/content/drive/MyDrive/Embodied_RL_Robustness/step13_final_freeze",
+  "n_hashed_artifacts": 24
+}

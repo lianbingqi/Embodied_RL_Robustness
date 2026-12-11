@@ -1,0 +1,10 @@
+result,placement,purpose
+FourRooms failure geometry,Main text,Controlled warning-geometry result
+FourRooms route-dependency heatmap,Main text,Hidden structural dependency
+Behavioral failure map,Main text or compact secondary figure,Source-mechanism non-identity
+FetchReach physics failure geometry,Main text,Physics-based external validation
+FetchReach metric-sensitivity curves,Main text / appendix depending page budget,Shift-dependent behavioral diagnostics
+Step 12 actuator-gain metric divergence,Appendix / robustness,Clipping-artifact control and metric sensitivity
+LOPO classifier + permutation,Main text table or appendix,Cross-policy behavioral separability
+Threshold sensitivity tables,Appendix,Robustness to tau selection
+Cross-environment warning-margin bar chart,Do not use,Severity scales are not quantitatively comparable

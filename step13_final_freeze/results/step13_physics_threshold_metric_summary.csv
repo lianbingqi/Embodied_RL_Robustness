@@ -1,0 +1,13 @@
+behavior_metric,family,threshold_tau,n_policies,behavior_boundaries_reached,success_boundaries_reached,mean_warning_margin_if_uncensored,minimum_warning_margin_lower_bound,all_policy_lower_bounds_positive
+path_efficiency,actuation,0.7,5,5,0,,0.6666666666666667,True
+path_efficiency,actuation,0.8,5,5,2,0.75,0.75,True
+path_efficiency,actuation,0.9,5,5,5,0.8600000000000001,0.8333333333333334,True
+path_efficiency,sensor,0.7,5,5,5,0.62,0.44999999999999996,True
+path_efficiency,sensor,0.8,5,5,5,0.5,0.30000000000000004,True
+path_efficiency,sensor,0.9,5,5,5,0.504,0.34,True
+temporal_efficiency,actuation,0.7,5,5,0,,0.75,True
+temporal_efficiency,actuation,0.8,5,5,2,0.8666666666666667,0.8333333333333334,True
+temporal_efficiency,actuation,0.9,5,5,5,0.9066666666666668,0.9000000000000001,True
+temporal_efficiency,sensor,0.7,5,5,5,0.6500000000000001,0.5,True
+temporal_efficiency,sensor,0.8,5,5,5,0.5,0.30000000000000004,True
+temporal_efficiency,sensor,0.9,5,5,5,0.504,0.34,True

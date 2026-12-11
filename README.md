@@ -3,6 +3,7 @@
 **University of Maryland, College Park — MSML642 Robotics Final Project**  
 **Authors:** Bingqi Lian and Yiwei Jin  
 **Instructor:** Jerry Wu
+
 **Research type:** empirical analysis of deployment-shift robustness in trained embodied reinforcement-learning policies
 
 This repository contains the original, lightly cleaned **Google Colab / Jupyter notebooks** and saved experiment artifacts supporting the final report. The RL learning algorithms are established implementations (PPO for MiniGrid FourRooms, SAC with hindsight experience replay for MuJoCo FetchReach). The project work focuses on controlled deployment interventions, trajectory measurements, configuration-level robustness, and statistical analysis.
